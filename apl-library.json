@@ -1,20 +1,20 @@
 {
-  "name": "hugr",
-  "package": "hugr",
-  "version": "1.0.0",
-  "title": "مكتبة hugr — مكتبة hugr للغة APL للغة APL",
-  "description": "مكتبة hugr للغة APL. كلمات عربية للغة APL تلف حزمة hugr.",
-  "entry": "hugr_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "hugr"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "hugr"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-hugr"
+ "name": "hugr",
+ "package": "hugr",
+ "version": "1.0.0",
+ "title": "مكتبة hugr للغة APL",
+ "description": "مكتبة hugr للغة APL. كلمات عربية للغة APL تلف حزمة hugr.",
+ "entry": "hugr_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "hugr"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "hugr"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-hugr"
 }
