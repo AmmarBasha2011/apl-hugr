@@ -3,7 +3,7 @@
  "package": "hugr",
  "version": "1.0.0",
  "title": "مكتبة hugr للغة APL",
- "description": "مكتبة hugr للغة APL. كلمات عربية للغة APL تلف حزمة hugr.",
+ "description": "تمثيل موحّد للبرامج الكمومية بأسماء عربية: تمريرات التحسين ونطاقها.",
  "entry": "hugr_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
